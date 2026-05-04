@@ -1,0 +1,186 @@
+<template>
+  <div>
+    <header class="hero-section">
+      <div class="header-white-bar border-top border-light border-2">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-3 position-relative d-flex justify-content-center justify-content-md-start">
+              <img src="/images/logo.png" alt="Agridera Logo" class="img-fluid logo-img" style="max-height: 70px" />
+              <svg class="mobile-menu-icon" viewBox="0 0 24 24" fill="none" stroke="#2b3a41" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+            </div>
+            <div class="col-md-9 d-flex flex-column align-items-end justify-content-center">
+              <!-- Search -->
+              <div class="search-container d-flex align-items-center">
+                <input type="text" class="search-box" placeholder="Search" />
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2b3a41" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="cursor: pointer">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+              </div>
+              <!-- Navigation -->
+              <nav class="nav">
+                <router-link class="nav-link" to="/">Home</router-link>
+                <router-link class="nav-link" to="#">Company Profile</router-link>
+                <router-link class="nav-link" to="/tomato">Products</router-link>
+                <router-link class="nav-link" to="#">Services</router-link>
+                <router-link class="nav-link" to="#">R & D</router-link>
+                <router-link class="nav-link" to="/contact">Contact</router-link>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-content" style="margin-top: 220px">
+        <h1 style="font-size: 48px; color: #735440; margin-bottom: 30px">Agridera Seeds and Agriculture Ltd</h1>
+        <button class="btn-read-more">READ MORE</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Icons -->
+      <section class="icons-section">
+        <div class="container">
+          <div class="d-flex justify-content-between text-center flex-wrap">
+            <div class="icon-box">
+              <img src="/images/icon-wheat.svg" alt="Wheat" />
+              <br /><span class="icon-text">Wheat</span>
+            </div>
+            <div class="icon-box">
+              <img src="/images/icon-watermelon.svg" alt="Watermelon" />
+              <br /><span class="icon-text">Confection Watermelon</span>
+            </div>
+            <div class="icon-box">
+              <img src="/images/icon-clover.svg" alt="Clover" />
+              <br /><span class="icon-text">Clover</span>
+            </div>
+            <div class="icon-box">
+              <img src="/images/icon-sunflower1.svg" alt="Sunflower" />
+              <br /><span class="icon-text">Confection Sunflower</span>
+            </div>
+            <div class="icon-box">
+              <img src="/images/icon-tomato.svg" alt="Tomato" />
+              <br /><span class="icon-text">Tomato</span>
+            </div>
+            <div class="icon-box">
+              <img src="/images/icon-eggplant.svg" alt="Eggplant" />
+              <br /><span class="icon-text">Eggplant P/O</span>
+            </div>
+            <div class="icon-box">
+              <img src="/images/icon-sunflower2.svg" alt="Sunflower" />
+              <br /><span class="icon-text">Ornamental Sunflower</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Vision & Mission -->
+      <section class="vision-mission-section">
+        <div class="container">
+          <div class="row align-items-center mb-5 pb-5">
+            <div class="col-md-6 pr-md-5">
+              <h2 style="font-size: 40px">Vision</h2>
+              <div class="separator">xxxxx</div>
+              <p>We believe in long-term growth with an emphasis on the potential of emerging markets. We also support the global need of feeding the growing population.</p>
+            </div>
+            <div class="col-md-6 text-center">
+              <img src="/images/vision-img.jpg" alt="Vision" class="img-fluid" style="box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1)" />
+            </div>
+          </div>
+
+          <div class="row align-items-center mt-5 pt-5">
+            <div class="col-md-6 text-center position-relative d-flex justify-content-center align-items-center">
+              <img src="/images/mission-img.jpg" alt="Mission" class="img-fluid" style="box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); position: relative; z-index: 1" />
+              <svg class="play-btn" style="position: absolute; z-index: 2; width: 80px; height: 80px; cursor: pointer; filter: drop-shadow(0px 10px 15px rgba(0, 0, 0, 0.15))" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="50" cy="50" r="50" fill="white" />
+                <path d="M65.5 47.4019C67.5 48.5566 67.5 51.4434 65.5 52.5981L43 65.5885C41 66.7432 38.5 65.2998 38.5 62.9904L38.5 37.0096C38.5 34.7002 41 33.2568 43 34.4115L65.5 47.4019Z" fill="#5b9446" />
+              </svg>
+            </div>
+            <div class="col-md-6 pl-md-5">
+              <h2 style="font-size: 40px">Mission</h2>
+              <div class="separator">xxxxx</div>
+              <p>Breeding and marketing seeds for advanced field crops and vegetable varieties that provide an added value to all supply chain partners.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Main Activities -->
+      <section class="activities-section">
+        <div class="container">
+          <h2 style="font-family: 'Roboto Slab', serif; color: #2b3a41; font-size: 36px; text-align: center">Agridera's main activities</h2>
+          <div class="separator mx-auto text-center" style="margin-bottom: 50px">xxxxx</div>
+
+          <div class="row mt-5">
+            <div class="col-md-4 activity-box">
+              <img src="/images/act-cotton.png" alt="Cotton" />
+              <h5>Open field crop seeds</h5>
+              <p>wheat, cotton, legumes, <br />hybrid confection sunflower</p>
+            </div>
+            <div class="col-md-4 activity-box">
+              <img src="/images/act-tomato.png" alt="Tomato" />
+              <h5>Vegetable seeds</h5>
+              <p>hybrid open field tomatoes, <br />eggplant, onion, paprika, etc.</p>
+            </div>
+            <div class="col-md-4 activity-box">
+              <img src="/images/act-sunflower.png" alt="Sunflower" />
+              <h5>Ornamental seeds</h5>
+              <p>hybrid cut sunflowers, hybrid <br />patio tomatoes, Bells of Irland, etc.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-section">
+      <div class="footer-top">
+        <div class="container d-flex justify-content-between align-items-center">
+          <div class="footer-nav"><a href="#">PROFILE</a><a href="#">MANAGEMENT</a><a href="#">PRODUCTS</a><a href="#">R&D</a><a href="#">LINKS</a><a href="#">SITEMAP</a><a href="#">CONTACT</a></div>
+          <div class="social-icons d-flex">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="19" stroke="#5b9446" stroke-width="2" />
+              <path d="M14 15V27H10V15H14ZM12 13.5C10.6 13.5 9.8 12.5 9.8 11.2C9.8 9.9 10.6 9 12 9C13.4 9 14.2 9.9 14.2 11.2C14.2 12.5 13.4 13.5 12 13.5ZM31 27H27V20.5C27 18.9 26.4 17.8 25 17.8C23.8 17.8 23 18.6 22.6 19.4C22.5 19.7 22.5 20.2 22.5 20.6V27H18.5C18.5 27 18.5 16 18.5 15H22.5V16.7C23.1 15.8 24.3 14.8 26.2 14.8C28.8 14.8 31 16.5 31 20.8V27Z" fill="#5b9446" />
+            </svg>
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="19" stroke="#5b9446" stroke-width="2" />
+              <path
+                d="M24 12H16C13.8 12 12 13.8 12 16V24C12 26.2 13.8 28 16 28H24C26.2 28 28 26.2 28 24V16C28 13.8 26.2 12 24 12ZM26.4 24C26.4 25.3 25.3 26.4 24 26.4H16C14.7 26.4 13.6 25.3 13.6 24V16C13.6 14.7 14.7 13.6 16 13.6H24C25.3 13.6 26.4 14.7 26.4 16V24ZM20 16.4C18 16.4 16.4 18 16.4 20C16.4 22 18 23.6 20 23.6C22 23.6 23.6 22 23.6 20C23.6 18 22 16.4 20 16.4ZM20 22C18.9 22 18 21.1 18 20C18 18.9 18.9 18 20 18C21.1 18 22 18.9 22 20C22 21.1 21.1 22 20 22ZM24.2 14.8C23.8 14.8 23.4 15.2 23.4 15.6C23.4 16 23.8 16.4 24.2 16.4C24.6 16.4 25 16 25 15.6C25 15.2 24.6 14.8 24.2 14.8Z"
+                fill="#5b9446"
+              />
+            </svg>
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="19" stroke="#5b9446" stroke-width="2" />
+              <path d="M29.5 16.8C29.3 15.8 28.5 15.1 27.6 14.9C25.9 14.5 20 14.5 20 14.5C20 14.5 14.1 14.5 12.4 14.9C11.5 15.1 10.7 15.8 10.5 16.8C10 18.5 10 22 10 22C10 22 10 25.5 10.5 27.2C10.7 28.2 11.5 28.9 12.4 29.1C14.1 29.5 20 29.5 20 29.5C20 29.5 25.9 29.5 27.6 29.1C28.5 28.9 29.3 28.2 29.5 27.2C30 25.5 30 22 30 22C30 22 30 18.5 29.5 16.8ZM17.8 24.8V19.2L23.2 22L17.8 24.8Z" fill="#5b9446" />
+            </svg>
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="19" stroke="#5b9446" stroke-width="2" />
+              <path
+                d="M29 14.8C28.3 15.1 27.5 15.3 26.6 15.4C27.4 14.9 28.1 14.1 28.4 13.1C27.6 13.6 26.8 13.9 25.9 14.1C25.2 13.3 24.1 12.8 22.9 12.8C20.6 12.8 18.8 14.7 18.8 16.9C18.8 17.2 18.8 17.5 18.9 17.8C15.5 17.7 12.4 16 10.4 13.5C10 14.1 9.8 14.8 9.8 15.6C9.8 17.1 10.5 18.3 11.6 19.1C11 19 10.4 18.9 9.8 18.6V18.6C9.8 20.6 11.2 22.2 13 22.6C12.7 22.7 12.3 22.7 12 22.7C11.8 22.7 11.5 22.7 11.3 22.6C11.8 24.2 13.3 25.4 15 25.5C13.6 26.6 11.8 27.2 9.8 27.2C9.5 27.2 9.2 27.2 8.9 27.1C10.7 28.3 12.8 29 15 29C22.4 29 26.4 22.9 26.4 17.6C26.4 17.4 26.4 17.3 26.4 17.1C27.2 16.5 27.9 15.7 28.4 14.9C27.8 15.2 27 15.4 26.3 15.5C27 15.1 27.6 14.4 27.9 13.5L29 14.8Z"
+                fill="#5b9446"
+              />
+            </svg>
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="20" cy="20" r="20" fill="#5b9446" />
+              <path d="M23.3 13.8H21C19.3 13.8 18 15.1 18 16.8V19H15.5V22.5H18V30.5H22V22.5H25L25.5 19H22V17.2C22 16.5 22.5 16 23.2 16H24.5V13.8C24.1 13.8 23.8 13.8 23.3 13.8Z" fill="#2d3b41" />
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="container text-center">
+          <span class="copyright-text">AGRIDERA SEEDS & AGRICULTURE LTD. © 2020</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+</template>
+
+<script>
+export default {
+  name: "Home",
+};
+</script>

@@ -1,0 +1,37 @@
+.footer-section {
+  padding: 0;
+}
+.footer-top {
+  background-color: #324950;
+  padding: 30px 0;
+}
+.footer-bottom {
+  background-color: #2b3e45;
+  padding: 20px 0;
+}
+.footer-nav a {
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  text-transform: uppercase;
+  margin-right: 25px;
+  text-decoration: none;
+}
+.footer-nav a:hover {
+  color: #5b9446;
+}
+.social-icons svg {
+  width: 28px;
+  height: 28px;
+  margin-left: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.social-icons svg:hover {
+  opacity: 0.8;
+}
+.copyright-text {
+  font-size: 12px;
+  color: #8c979c;
+  letter-spacing: 0.5px;
+}
